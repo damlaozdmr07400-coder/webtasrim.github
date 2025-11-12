@@ -1,0 +1,104 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basit Web Sayfası</title>
+  <style>
+    /* ---- Basit reset ---- */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html,body { height: 100%; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color: #222; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ---- Yerleşim ---- */
+    .container { max-width: 1000px; margin: 0 auto; padding: 24px; }
+
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+    nav a { margin-left: 14px; font-size: 0.95rem; opacity: 0.9; }
+
+    /* ---- Hero ---- */
+    .hero { margin-top: 28px; background: linear-gradient(135deg,#7dd3fc33,#0de480e2); border-radius: 14px; padding: 28px; display: grid; grid-template-columns: 1fr 320px; gap: 20px; align-items: center; }
+    .hero h1 { font-size: 1.9rem; margin-bottom: 8px; }
+    .hero p { color: #374151; line-height: 1.5; }
+    .cta { margin-top: 12px; display: inline-block; padding: 10px 16px; border-radius: 10px; background: #430ee4; color: white; font-weight: 600; }
+
+    /* ---- Kartlar ---- */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 16px; margin-top: 22px; }
+    .card { background: white; border-radius: 12px; padding: 16px; box-shadow: 0 6px 20px rgba(16,24,40,0.06); }
+    .card h3 { margin-bottom: 8px; font-size: 1.05rem; }
+    .card p { font-size: 0.93rem; color: #14d2f4f4; }
+
+    /* ---- Footer ---- */
+    footer { margin-top: 30px; padding: 18px 0; border-top: 1px solid #6d9ef3; color: #6b7280; font-size: 0.9rem; }
+
+    /* ---- Responsive ---- */
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero .side { order: -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Damla ÖZDEMİR<Ri:a></Ri:a></div>
+      <nav>
+        <a href="#">Anasayfa</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="Tanıtım">
+      <div>
+        <h1>Basit, hızlı ve güzel bir web sayfası</h1>
+        <p>Bu web sayfasını ben tasarladım önceligim sade hızlı ve güzel bir web sayfası olmasıydı.</p>
+        <a class="cta" href="#ozellikler">Özelliklere Bak</a>
+      </div>
+
+      <div class="side" style="text-align:right;">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='160'><rect rx='12' width='100%' height='100%' fill='%23e6f7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23007ab8' font-family='Arial' font-size='18'>Görsel Alanı</text></svg>" alt="Örnek görsel" style="max-width:100%; border-radius:10px; box-shadow:0 6px 18px rgba(2,6,23,0.06);" />
+      </div>
+    </section>
+
+    <main>
+      <h2 id="ozellikler" style="margin-top:24px;">Özellikler</h2>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <h3>Web tasarım</h3>
+          <p>Basit HTML ve CSS kodu ile web sayfası tasarlıyorum </p>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Notlarım</h3>
+          <p>Burada ise bilgisayar programcılıgı le önemli ve kısa notlar alıyorum.</p>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Kaynaklar</h3>
+          <p>Faydalı web sitelerinden ögrenme araçları derliyorum.</p>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Hedeflerim</h3>
+          <p>Bilgileri paylaşarak eglenceli şekilde ögrenmek ve daha güzel projelere imza atmak.</p>
+        </article>
+      </div>
+
+      <section id="iletisim" style="margin-top:22px;">
+        <h2>İletişim</h2>
+        <p>Bir şey sormak istersen: <strong>özdemir.damla@gmail.com</strong></p>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div>© 2025 Damla ÖZDEMİR. Tüm hakları saklıdır.</div>
+        <div style="opacity:0.85;">Hazır demo — düzenlemek için dosyayı aç.</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
